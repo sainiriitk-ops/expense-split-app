@@ -8,4 +8,13 @@ A private, free Splitwise-style expense-sharing app for our friend group: no dai
 
 Stack: React + TypeScript + Vite, Capacitor (Android), Supabase.
 
-Status: Week 1 — foundations. App scaffolding and the money module come next.
+## Getting started
+
+```bash
+npm install
+cp .env.example .env   # fill in from your Supabase project
+npm run dev
+npm test
+```
+
+Status: Week 1 done — app scaffold and the money module (`src/lib/money`: parsing, splitting, balances, simplify-debts, pairwise debts) with property tests and 100% coverage. Next: auth and the first screens.
