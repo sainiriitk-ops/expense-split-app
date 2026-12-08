@@ -17,4 +17,4 @@ npm run dev
 npm test
 ```
 
-Status: Week 1 done — app scaffold and the money module (`src/lib/money`: parsing, splitting, balances, simplify-debts, pairwise debts) with property tests and 100% coverage. Next: auth and the first screens.
+Status: Week 2 in progress — sign-in (Google + email link), groups list with your balance, create group, invite links, join, and placeholder members ("I'm Karan") are in. Next: add expense, balances and settle up.
