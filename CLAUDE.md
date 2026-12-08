@@ -54,7 +54,7 @@ docs/plan.md          the plan
 - IDs for expenses and settlements are generated on the client (`crypto.randomUUID()`) and double as idempotency keys. Retrying is always safe.
 - Edits pass `expected_version`. On error code `40001`, show a "someone else changed this" prompt with a reload. Never silently overwrite.
 - Soft delete only (`deleted_at`). Balances and lists filter it out.
-- Never put the service-role key in the app, the repo or client code. It belongs only in GitHub secrets and Edge Function env.
+- The client uses the publishable key (`VITE_SUPABASE_PUBLISHABLE_KEY`). Never put the secret key (`sb_secret_...`, formerly service_role) in the app, the repo or client code. It belongs only in GitHub secrets and Edge Function env.
 
 ## Workflow
 
